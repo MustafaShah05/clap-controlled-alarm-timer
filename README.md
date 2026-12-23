@@ -143,7 +143,3 @@ Falstad was used to plan the signal routing, counter rollover, preset decoding, 
     ├── DESIGN_DECISIONS.md
     └── VERIFICATION.md
 ```
-
-## Limitations and possible improvements
-
-The breadboard build is sensitive to loose connections, component tolerances, long signal paths, and background noise. A PCB would make the circuit cleaner and more repeatable. A crystal-derived clock would improve timing accuracy, and an adjustable detection threshold would make the microphone input easier to tune for different rooms.
